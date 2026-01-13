@@ -9,7 +9,7 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=ayushsingh0104&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushsingh0104&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!--
 **ayushsingh0104/ayushsingh0104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
